@@ -13,3 +13,5 @@ Based on the average score, this solution is considered a Pattern Candidate.
 ## Rule of Three Comparison
 
 This validator was implemented only once, so it does not fully meet the Rule of Three. To become a true pattern, it must be implemented independently at least two more times in different contexts.
+
+Extra test explanation added.
